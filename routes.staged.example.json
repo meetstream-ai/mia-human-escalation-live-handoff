@@ -1,0 +1,32 @@
+{
+  "triggers": {
+    "explicit_human": { "stages": [
+      { "route": "support_slack", "waitSeconds": 30 },
+      { "route": "support_whatsapp", "waitSeconds": 30 },
+      { "route": "support_phone", "waitSeconds": 60 }
+    ] },
+    "authority_limit": { "stages": [
+      { "route": "support_slack", "waitSeconds": 30 },
+      { "route": "support_whatsapp", "waitSeconds": 30 },
+      { "route": "support_phone", "waitSeconds": 60 }
+    ] },
+    "blocker_question": { "stages": [
+      { "route": "support_slack", "waitSeconds": 30 },
+      { "route": "support_whatsapp", "waitSeconds": 30 },
+      { "route": "support_phone", "waitSeconds": 60 }
+    ] }
+  },
+  "recipients": {
+    "support_slack": { "channel": "slack_api", "conversation": "C0000000000", "replyUser": "U0000000000" },
+    "support_whatsapp": {
+      "channel": "whatsapp",
+      "to": "+15551234567",
+      "contentSid": "HX00000000000000000000000000000000"
+    },
+    "support_phone": { "channel": "voice", "to": "+15551234567" }
+  },
+  "ackSeconds": 60,
+  "handoffSeconds": 180,
+  "liveLimitSeconds": 0,
+  "fallback": "resume"
+}

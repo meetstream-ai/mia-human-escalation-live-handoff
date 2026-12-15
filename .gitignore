@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+routes.json
+handoff.config.json
+.data/
+*.sqlite*
+node_modules/
+.DS_Store

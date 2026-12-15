@@ -1,0 +1,23 @@
+{
+  "triggers": {
+    "explicit_human": "support_slack",
+    "authority_limit": "support_slack",
+    "blocker_question": "support_slack"
+  },
+  "recipients": {
+    "support_slack": { "channel": "slack", "webhookEnv": "SLACK_WEBHOOK_URL" },
+    "blocker_slack": { "channel": "slack_api", "conversation": "C0000000000", "replyUser": "U0000000000" },
+    "phone_sms": { "channel": "sms", "to": "+15551234567" },
+    "phone_voice": { "channel": "voice", "to": "+15551234567" },
+    "whatsapp_call": { "channel": "whatsapp_voice", "to": "+15551234567" },
+    "phone_whatsapp": {
+      "channel": "whatsapp",
+      "to": "+15551234567",
+      "contentSid": "HX00000000000000000000000000000000"
+    }
+  },
+  "ackSeconds": 60,
+  "handoffSeconds": 180,
+  "liveLimitSeconds": 0,
+  "fallback": "resume"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "mia-human-escalation-live-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meetstream-ai/mia-human-escalation-live-handoff.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "ctl": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "twilio": "^6.3.1"
+  }
+}

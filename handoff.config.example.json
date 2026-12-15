@@ -1,0 +1,36 @@
+{
+  "publicBaseUrl": "",
+  "port": 8080,
+  "meetstream": {
+    "apiKey": "",
+    "keySource": "meetstream"
+  },
+  "slack": {
+    "webhookUrl": ""
+  },
+  "twilio": {
+    "accountSid": "",
+    "authToken": "",
+    "voiceFrom": "",
+    "whatsappFrom": "",
+    "responderNumber": ""
+  },
+  "auth": {
+    "adminToken": "",
+    "toolToken": ""
+  },
+  "routing": {
+    "triggers": {
+      "explicit_human": "support_slack",
+      "authority_limit": "support_slack",
+      "blocker_question": "support_slack"
+    },
+    "recipients": {
+      "support_slack": { "channel": "slack" }
+    },
+    "ackSeconds": 60,
+    "handoffSeconds": 180,
+    "liveLimitSeconds": 0,
+    "fallback": "resume"
+  }
+}
